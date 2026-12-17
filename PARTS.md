@@ -26,10 +26,10 @@ An empty file is a placeholder for a part not modeled yet.
 | Gasket | gasket | G | `stl/gasket/G_001.stl` | YES |
 | Gasket | gasket (large) | GL | `stl/gasket/GL_001.stl` | NO |
 | Gasket | antenna gasket | GA | `stl/gasket/GA_001.stl` | YES |
-| Mount | bracket | BA | `stl/mount/BA_001.stl` | NO |
-| Mount | bracket (large) | BAL | `stl/mount/BAL_001.stl` | NO |
-| Solar | solar panel | SP | `stl/solar/SP_001.stl` | YES |
-| Solar | solar panel (large) | SPL | `stl/solar/SPL_001.stl` | NO |
-| Cutters | threaded inserts | IN | `stl/cutters/IN_001.stl` | YES |
-| Mount | buckle, male | BUM | `stl/mount/BUM_001.stl` | YES |
-| Mount | buckle, female | BUF | `stl/mount/BUF_001.stl` | YES |
+| Mount | bracket | BA | `stl/other/mount/BA_001.stl` | NO |
+| Mount | bracket (large) | BAL | `stl/other/mount/BAL_001.stl` | NO |
+| Solar | solar panel | SP | `stl/other/solar/SP_001.stl` | YES |
+| Solar | solar panel (large) | SPL | `stl/other/solar/SPL_001.stl` | NO |
+| Cutters | threaded inserts | IN | `stl/other/cutters/IN_001.stl` | YES |
+| Mount | buckle, male | BUM | `stl/other/mount/BUM_001.stl` | YES |
+| Mount | buckle, female | BUF | `stl/other/mount/BUF_001.stl` | YES |
